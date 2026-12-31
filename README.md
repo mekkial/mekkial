@@ -15,7 +15,7 @@ I build **AI agents and chatbots**, and the **web apps** around them. I focus on
 | [**Maqbool**](https://github.com/ahmedsiddiqui90/maqbool) | An AI sales assistant for car and property dealers that asks before it books (team project; I built the agent core and deployment) | LangGraph, PostgreSQL, React |
 | [**QanoonArena G20**](https://github.com/mekkial/QanoonArena-G20) | A legal chatbot whose memory raised its practice score from 55.8 to 89.8 (team project) | LangGraph, NetworkX, Qwen3 |
 
-GigBid, Tacit and Job Tracker each have a short film with sound on their project page.
+**[Watch the films](https://mekkial.github.io):** each project above has a short film with sound.
 
 ## What I can build for you
 - Chatbots that answer from your own documents, with sources
